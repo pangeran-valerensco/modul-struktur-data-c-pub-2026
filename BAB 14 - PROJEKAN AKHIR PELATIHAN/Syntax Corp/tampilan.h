@@ -1,0 +1,17 @@
+void mulaiLayar(const char *judul);
+void barisTeks(const char *teks);
+void barisTengah(const char *teks);
+void awalBaris();
+void akhirBaris(int lebar);
+void tampilMenu(const char *pilihan[], int jumlah, const char *kembali);
+int pilihMenu(int maksimum, int adaNol);
+int pilihHalaman(int halaman, int total);
+int pilihDaftar(int halaman, int total);
+void tungguKembali();
+void pemberitahuan(const char *judul, const char *pesan);
+void pemberitahuanSalah(const char *judul, const char *pesan);
+int bacaNomor(const char *label, int minimum, int maksimum);
+void inputTeks(const char *label, char buffer[], int kapasitas);
+void inputTanggal(const char *label, char buffer[]);
+void inputNamaAkun(const char *label, char buffer[]);
+void inputPassword(const char *label, char buffer[]);

@@ -1,0 +1,61 @@
+101/Raka Pratama/Ketua/Pengurus Inti
+102/Nadia Putri/Sekretaris/Pengurus Inti
+103/Bagas Saputra/Koordinator/Pendidikan
+104/Laras Ayu/Anggota/Humas
+105/Damar Aji/Anggota/Pendidikan
+106/Sinta Maharani/Koordinator/Humas
+201/Abdul Hafiz Tanjung, S.E., M.Si., Ak., CA/Pembina/Pembina
+202/Pangeran Valerensco Rivaldi Hutabarat/Ketua/Pengurus Inti
+203/Ikram Fuadi Rambe/Keamanan/Pengurus Inti
+204/Khalisha Ulfa Marsha/Sekretaris/Pengurus Inti
+205/Andini Siti Nuriyanti/Bendahara Internal/Pengurus Inti
+206/Sri Rahayu Lestari/Bendahara Eksternal/Pengurus Inti
+207/Rickhy Ramadhan/Koordinator/Pendidikan dan Pelatihan
+208/Raysha Fauziyah Andani/Sekretaris/Pendidikan dan Pelatihan
+209/Zaky Setiawan/Koordinator/Pelatihan Bahasa Inggris
+210/Muhammad Farid/Koordinator/Keasramaan
+211/Ahmad Zaki Hosammido/Koordinator/Kerohanian
+212/M Saroni/Koordinator/Kesejahteraan
+213/Fajar Sidik/Koordinator/Kesehatan
+214/M Haikal/Koordinator/Kebersihan
+215/Yudistira Syahputra/Koordinator/Hubungan Masyarakat
+216/Yudistira Syahpyutra/Anggota/Pendidikan dan Pelatihan
+217/Taufik Rahman Tanjung/Anggota/Pendidikan dan Pelatihan
+218/Izhar Harahap/Anggota/Pendidikan dan Pelatihan
+219/M Faiq Emil Fuadi/Anggota/Pendidikan dan Pelatihan
+220/Alif Rifki Pratama/Anggota/Pendidikan dan Pelatihan
+221/Dhea Firmasari/Anggota/Pendidikan dan Pelatihan
+222/Nabila Monica/Anggota/Pendidikan dan Pelatihan
+223/Ines Karlina/Anggota/Pendidikan dan Pelatihan
+224/Miftahul Jannah Harahap/Anggota/Pendidikan dan Pelatihan
+225/Dea Afrilia/Anggota/Pendidikan dan Pelatihan
+226/Alfarizi/Anggota/Pelatihan Bahasa Inggris
+227/Apriliyanti/Anggota/Pelatihan Bahasa Inggris
+228/Sri Muthian/Anggota/Pelatihan Bahasa Inggris
+229/Azhar Farizi/Anggota/Keasramaan
+230/Ewi Lestari Harahap/Anggota/Keasramaan
+231/Yusri Hasanah/Anggota/Keasramaan
+232/Ade Dermawan/Anggota/Kerohanian
+233/Ali Sahroji/Anggota/Kesejahteraan
+234/Sri Muthia Ningrum/Anggota/Kesejahteraan
+235/Galang Ponco Maulana/Anggota/Kesejahteraan
+236/Padellan Riski/Anggota/Kesehatan
+237/Alfa Rizi/Anggota/Kebersihan
+238/Raja Tegar Albaihaqi/Anggota/Kebersihan
+239/Ulil Arsyad Ramadhan/Anggota/Kebersihan
+240/Yudistira Syahpyutra/Anggota/Pelatihan Bahasa Inggris
+241/Taufik Rahman Tanjung/Anggota/Pelatihan Bahasa Inggris
+242/Fajar Sidik/Anggota/Pelatihan Bahasa Inggris
+243/M Faiq Emil Fuadi/Anggota/Pelatihan Bahasa Inggris
+244/Alif Rifki Pratama/Anggota/Pelatihan Bahasa Inggris
+245/Dhea Firmasari/Anggota/Pelatihan Bahasa Inggris
+246/Raysha Fauziyah Andani/Anggota/Pelatihan Bahasa Inggris
+247/Sri Rahayu Lestari/Anggota/Pelatihan Bahasa Inggris
+248/Dea Afrilia/Anggota/Pelatihan Bahasa Inggris
+249/Nabila Monica/Anggota/Kerohanian
+250/Andini Siti Nuriyanti/Anggota/Kerohanian
+251/Miftahul Jannah Harahap/Anggota/Kesehatan
+252/Apriliyanti/Anggota/Kesehatan
+253/M Faiq Emil Fuadi/Anggota/Hubungan Masyarakat
+254/Dea Afrilia/Anggota/Hubungan Masyarakat
+255/Nabila Monica/Anggota/Hubungan Masyarakat

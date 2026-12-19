@@ -1,0 +1,12 @@
+K001/Kamera Dokumentasi/Multimedia/2
+K002/Tripod/Multimedia/4
+K003/Proyektor/Presentasi/1
+K004/Kabel HDMI/Presentasi/6
+K005/Layar Proyektor/Presentasi/2
+K006/Mikrofon/Audio/4
+K007/Speaker Portabel/Audio/2
+K008/Adaptor USB-C/Aksesori/3
+K009/Kartu Memori/Aksesori/5
+K010/Kabel Terminal/Listrik/4
+K011/Lampu LED/Multimedia/2
+K012/Dudukan Ponsel/Multimedia/3

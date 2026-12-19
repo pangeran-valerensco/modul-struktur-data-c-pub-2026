@@ -1,0 +1,15 @@
+1/Pangeran Valerensco Rivaldi Hutabarat/Pointer dan alamat memori
+2/Khalisha Ulfa Marsha/Array dua dimensi
+3/Andini Siti Nuriyanti/Deklarasi dan penggunaan struct
+4/Sri Rahayu Lestari/Validasi input nama
+5/Rickhy Ramadhan/Operasi singly linked list
+6/Yudistira Syahputra/Pencarian linear
+7/Izhar Harahap/Pencarian binary search
+8/Taufik Rahman Tanjung/Pengurutan insertion sort
+9/Raysha Fauziyah Andani/Pengurutan bubble sort
+10/Nabila Monica/Operasi stack
+11/M Faiq Emil Fuadi/Antrean dengan linked list
+12/Alif Rifki Pratama/Pembacaan data dari file
+13/Ikram Fuadi Rambe/Penulisan data ke file
+14/Dea Aprilia/Doubly linked list
+15/Fajar Sidik/Traversal tree

@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jalankan Syntax Pinjam",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "Start-Process -FilePath (Join-Path (Get-Location) 'syntax-pinjam.exe') -WorkingDirectory (Get-Location).Path -Wait"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": "Build Syntax Pinjam",
+      "problemMatcher": []
+    },
+    {
+      "label": "Build Syntax Pinjam",
+      "type": "process",
+      "command": "gcc",
+      "args": [
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-g",
+        "main.c",
+        "data.c",
+        "file.c",
+        "tampilan.c",
+        "validasi.c",
+        "transaksi.c",
+        "-o",
+        "syntax-pinjam.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    }
+  ]
+}
